@@ -1,0 +1,7 @@
+html, body { margin: 0; height: 100%; background: #101214; color: #d8dee4; font: 13px "Segoe UI", sans-serif; }
+body { display: flex; flex-direction: column; }
+header { display: flex; gap: 6px; align-items: center; padding: 6px 8px; border-bottom: 1px solid #262a2f; }
+button { background: #1b1f23; color: inherit; border: 1px solid #30363d; border-radius: 5px; padding: 4px 10px; cursor: pointer; }
+button:hover { border-color: #6b7682; }
+#status { flex: 1; text-align: right; opacity: .7; }
+main { flex: 1; min-height: 0; padding: 4px 0 0 6px; }

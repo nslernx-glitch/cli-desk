@@ -1,0 +1,11 @@
+{
+  "name": "cli-desk",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "vendor": "node scripts/vendor.js",
+    "build": "npm run vendor && tauri build"
+  },
+  "dependencies": { "@xterm/xterm": "^5.5.0", "@xterm/addon-fit": "^0.10.0" },
+  "devDependencies": { "@tauri-apps/cli": "^2" }
+}

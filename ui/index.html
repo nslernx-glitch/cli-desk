@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CLI Desk</title>
+  <link rel="stylesheet" href="vendor/xterm.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button data-mode="tui">Workspace</button>
+    <button data-mode="shell">Commands</button>
+    <button data-mode="login">Sign in</button>
+    <button data-mode="doctor">Doctor</button>
+    <button data-mode="upgrade">Update Kite CLI</button>
+    <button data-mode="install" id="install" hidden>Install Kite CLI</button>
+    <span id="status"></span>
+    <button id="update">Check app update</button>
+  </header>
+  <main id="term"></main>
+  <script src="vendor/xterm.js"></script>
+  <script src="vendor/addon-fit.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

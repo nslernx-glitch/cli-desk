@@ -1,0 +1,25 @@
+{
+  "productName": "CLI Desk",
+  "version": "0.1.0",
+  "identifier": "in.clidesk.desktop",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "label": "main", "title": "CLI Desk (unofficial Kite CLI window)", "width": 1200, "height": 780, "minWidth": 800, "minHeight": 500 }],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "createUpdaterArtifacts": true,
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.ico"],
+    "windows": { "nsis": { "installMode": "currentUser" } }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEEzMjhFOUUwMUZCOEVCRDcKUldUWDY3Z2Y0T2tvbzNUdTduNnVESEdIZ1RKNU82QlBlNkROQU5YQlZaSCtUQzg2dEI3T2FwTDcK",
+      "endpoints": ["https://github.com/nslernx-glitch/cli-desk/releases/latest/download/latest.json"],
+      "windows": { "installMode": "passive" }
+    }
+  }
+}
